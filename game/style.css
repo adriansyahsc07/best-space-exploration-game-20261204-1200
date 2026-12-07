@@ -1,0 +1,32 @@
+/* DARKCHART stage styling: a brass-and-ink cartographer's table floating in the dark. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #04060d;
+  color: #d8e2f2;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 10px;
+  background: radial-gradient(1200px 700px at 50% 38%, #0a1226 0%, #04060d 70%);
+}
+#game {
+  width: min(1280px, 100vw);
+  height: auto;
+  border: 1px solid #2b3c5f;
+  border-radius: 6px;
+  box-shadow: 0 0 0 4px #0a0f1e, 0 24px 80px rgba(0, 0, 0, 0.8), 0 0 90px rgba(64, 110, 200, 0.12);
+  cursor: pointer;
+  background: #05070f;
+}
+#fallback {
+  margin: 0;
+  font-size: 13px;
+  letter-spacing: 0.08em;
+  color: #7e8fb3;
+}
